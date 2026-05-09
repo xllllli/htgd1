@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.Rhistory
+.venv/
+venv/
+env/
+
+# Frontend
+web/node_modules/
+web/dist/
+web/npm-debug.log*
+web/yarn-debug.log*
+web/yarn-error.log*
+web/tests/**/coverage/
+
+# Runtime/local state
+backend/data/.history/
+backend/data/license_state.json
+backend/data/license_codes.json
+backend/data/remote_settings.json
+backend/data/remote_sync_meta.json
+backend/data/assistant_command_logs.json
+
+# Model weights and large generated artifacts
+models/**/*.pt
+models/**/*.bin
+models/**/*.h5
+models/**/*.msgpack
+models/joint_rbt3/joint_model*
+data/hf_cache/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
